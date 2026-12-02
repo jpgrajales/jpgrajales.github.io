@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Forum&family=Marcellus&display=swap"
+    rel="stylesheet" />
+  <title>Mi portafolio | Juan Pablo Gómez Grajales</title>
+</head>
+
+<body>
+  <header>
+    <h1>Juan Pablo Gómez Grajales</h1>
+    <nav class="menu" aria-label="Navegación principal">
+      <button type="button" class="menu-hamburguesa" id="btn-menu" aria-expanded="false" aria-controls="lista-menu"
+        aria-label="Abrir menú de navegación">
+        ☰
+      </button>
+      <ul id="lista-menu">
+        <li><a href="#acerca-de-mi">Acerca de mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#intereses">Intereses</a></li>
+        <li><a href="#formulario">Formulario</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <hr class="linea-horizontal" />
+
+    <section id="acerca-de-mi" class="hero">
+      <div class="hero-texto">
+        <span class="hero-etiqueta">Desarrollador de software en formación</span>
+        <h2>Hola, soy Juan Pablo Gómez</h2>
+        <p>
+          Estoy estudiando
+          <strong>Análisis y Desarrollo de Software</strong> (2.º trimestre),
+          enfocándome en HTML, CSS y JavaScript.
+        </p>
+        <p>
+          Me metí en este mundo porque me intriga cómo todo lo que vemos en
+          internet funciona por líneas de código; me parece increíble y muy
+          teso. Mis intereses en este campo son conseguir trabajo y tener un
+          proyecto propio.
+        </p>
+        <div class="hero-botones">
+          <a href="#proyectos" class="btn-principal">Ver proyectos</a>
+          <a href="#contacto" class="btn-secundario">Contáctame</a>
+        </div>
+      </div>
+
+      <div class="hero-imagen">
+        <img src="fotojuanpablogomez.jpg" alt="Foto de Juan Pablo Gómez" />
+      </div>
+    </section>
+
+    <hr class="linea-horizontal" />
+
+    <div id="contenedor">
+      <section id="habilidades">
+        <h2>Habilidades</h2>
+        <p>Mis habilidades aprendidas son:</p>
+
+        <div>
+          <h3>Primer trimestre</h3>
+          <ol>
+            <li>Fundamentos de Python (50%)</li>
+            <li>Fundamentos de SQL (50%)</li>
+          </ol>
+        </div>
+
+        <div>
+          <h3>Segundo trimestre</h3>
+          <ol>
+            <li>HTML (60%)</li>
+            <li>CSS (40%)</li>
+            <li>JavaScript (8%)</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="habilidades-blandas">
+        <h2>Habilidades blandas</h2>
+        <p>Mis habilidades blandas son:</p>
+        <ol>
+          <li>Trabajo en equipo</li>
+          <li>Escucha activa</li>
+          <li>Paciencia</li>
+          <li>Comunicación asertiva</li>
+        </ol>
+      </section>
+    </div>
+
+    <hr class="linea-horizontal" />
+
+    <section id="proyectos">
+      <h2>Mis proyectos</h2>
+      <article>
+        <h3>JFDP Clínica</h3>
+        <p>
+          Ahora mismo tengo un proyecto llamado
+          <strong>JFDP Clínica</strong>, que desarrollo junto a David, José
+          Manuel y Félix.
+        </p>
+        <a href="#proyectos">
+          <img src="logo-jfdp.jpg.jpg" alt="Logo del proyecto JFDP Clínica" />
+        </a>
+      </article>
+    </section>
+
+    <hr class="linea-horizontal" />
+
+    <section id="intereses">
+      <h2 id="titulo-interes">Mis intereses</h2>
+
+      <div class="contenedor-intereses">
+        <article class="tarjeta-interes">
+          <h3>Cloud</h3>
+          <img src="https://img.computing.es/wp-content/uploads/2024/03/19095219/Cloud-Computing-1.jpg"
+            alt="Arquitectura y servicios en la nube" />
+        </article>
+
+        <article class="tarjeta-interes">
+          <h3>Bases de datos</h3>
+          <img
+            src="https://unirfp.unir.net/wp-content/uploads/sites/23/2025/08/Que-hace-un-administrador-de-bases-de-datos1.jpg"
+            alt="Modelado y administración de bases de datos" />
+        </article>
+
+        <article class="tarjeta-interes">
+          <h3>Inteligencia Artificial</h3>
+          <img src="https://i.blogs.es/efc261/_32ae3b77-7eb8-49f6-b651-c46800dd91ea/450_1000.jpeg"
+            alt="Concepto visual de inteligencia artificial" />
+        </article>
+      </div>
+    </section>
+
+    <hr class="linea-horizontal" />
+
+    <section id="formulario">
+      <h2>Formulario</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="nombre">¿Cuál es tu nombre?</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+        </div>
+
+        <div>
+          <label for="email">¿Cuál es tu correo electrónico?</label>
+          <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required />
+        </div>
+
+        <div>
+          <label for="fecha">¿Cuál es tu fecha de nacimiento?</label>
+          <input type="date" id="fecha" name="fecha" />
+        </div>
+
+        <fieldset>
+          <legend>¿Cuál es tu género?</legend>
+          <div>
+            <input type="radio" name="genero" id="masculino" value="Masculino" />
+            <label for="masculino">Masculino</label>
+          </div>
+          <div>
+            <input type="radio" name="genero" id="femenino" value="Femenino" />
+            <label for="femenino">Femenino</label>
+          </div>
+        </fieldset>
+
+        <div>
+          <label for="cursos"><strong>Cursos</strong></label>
+          <select id="cursos" name="cursos">
+            <option value="Adso">Análisis y Desarrollo de Software</option>
+            <option value="Eventos">Operación de eventos</option>
+            <option value="Automatizacion">Automatización de procesos</option>
+          </select>
+        </div>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <hr class="linea-horizontal" />
+
+    <section id="contacto">
+      <h2>Contáctame</h2>
+      <p>📩 <strong>Correo:</strong> ejemplo.jp@email.com</p>
+      <p>📞 <strong>Teléfono:</strong> 11111246</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Creado con amor</p>
+    <p>© 2026 Mi Sitio Web - Todos los derechos reservados</p>
+  </footer>
+  <script src="menuhamburguesa.js"></script>
+</body>
+
+</html>

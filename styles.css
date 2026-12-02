@@ -1,0 +1,477 @@
+:root {
+  --primary-color: #be8926;
+  --secundary-color: #856f28b4;
+  --terciary-color: rgb(13, 96, 163);
+  --text-dark: #201b08;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to bottom right, #3498db, rgb(228, 196, 13));
+  margin: 5%;
+  font-family: "Marcellus", serif;
+  color: #111111;
+}
+
+/* --- ESTILOS BASE (DESKTOP) --- */
+h1,
+h2 {
+  font-family: "Cinzel", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--secundary-color);
+}
+
+h1 {
+  text-align: center;
+  color: #201b08;
+  /* Mejor contraste sobre el fondo degradado */
+}
+
+h3,
+h4 {
+  font-family: "Cinzel", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--terciary-color);
+}
+
+/* Menú de navegación y menú hamburguesa */
+.menu-hamburguesa {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: var(--text-dark);
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.menu-hamburguesa:hover {
+  background-color: rgba(255, 255, 255, 0.35);
+  transform: scale(1.05);
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 50px;
+  justify-content: center;
+  font-size: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  font-style: normal;
+}
+
+a {
+  color: #030268b4;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.menu a {
+  display: inline-block;
+}
+
+a:hover {
+  color: green;
+}
+
+.menu a:hover {
+  transform: translateY(-2px);
+}
+
+.linea-horizontal {
+  border: none;
+  height: 3px;
+  background-color: #201b08;
+  margin: 25px 0;
+}
+
+/* Animación de entrada */
+@keyframes aparecerSuave {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- SECCIÓN HERO (ACERCA DE MÍ) --- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 40px 30px;
+  background-color: white;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  animation: aparecerSuave 0.6s ease-out both;
+}
+
+.hero-texto {
+  flex: 1;
+}
+
+.hero-etiqueta {
+  display: inline-block;
+  background-color: rgb(235, 193, 116);
+  color: #201b08;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.hero-texto h2 {
+  font-size: 32px;
+  color: #201b08;
+  margin: 10px 0 15px;
+}
+
+.hero-botones {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.btn-principal,
+.btn-secundario {
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-principal {
+  background-color: var(--terciary-color);
+  color: white;
+}
+
+.btn-principal:hover {
+  background-color: #094578;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.btn-secundario {
+  border: 2px solid var(--terciary-color);
+  color: var(--terciary-color);
+}
+
+.btn-secundario:hover {
+  background-color: var(--terciary-color);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.hero-imagen {
+  flex: 0 0 260px;
+  /* Ancho fijo elegante para tu foto */
+}
+
+.hero-imagen img {
+  width: 260px;
+  height: 260px;
+  max-width: none;
+  object-fit: cover;
+  border-radius: 50%;
+  /* Foto circular */
+  border: 4px solid var(--primary-color);
+  margin: 0 auto;
+}
+
+/* Tarjetas principales de 1 columna */
+#proyectos,
+#formulario,
+#contacto {
+  padding: 20px;
+  background-color: white;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Contenedor de 2 columnas (Habilidades) */
+#contenedor {
+  display: flex;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  gap: 15px;
+}
+
+/* Celdas de Habilidades al 50% */
+#habilidades,
+#habilidades-blandas {
+  padding: 15px;
+  width: 50%;
+  background-color: whitesmoke;
+  border-radius: 5px;
+}
+
+#habilidades li,
+#habilidades-blandas li {
+  font-style: italic;
+  margin-bottom: 5px;
+}
+
+#titulo-interes {
+  text-align: center;
+  padding: 10px;
+  background-color: rgb(235, 193, 116);
+  border-radius: 8px;
+}
+
+/* Contenedor principal de la sección intereses */
+#intereses {
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Respectivo uso del grid */
+.contenedor-intereses {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.tarjeta-interes {
+  padding: 20px;
+  background-color: whitesmoke;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+
+.tarjeta-interes:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Iguala el tamaño de todas las imágenes sin deformarlas */
+.tarjeta-interes img {
+  width: 100%;
+  height: 180px;
+  max-width: none;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+p {
+  color: black;
+  line-height: 1.5;
+}
+
+img {
+  max-width: 800px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto 0;
+  border-radius: 8px;
+}
+
+/* Estilos del formulario */
+#formulario>form>div,
+#formulario fieldset {
+  margin-bottom: 16px;
+}
+
+#formulario fieldset {
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 12px 16px;
+}
+
+#formulario fieldset div {
+  margin-bottom: 8px;
+}
+
+#formulario input[type="text"],
+#formulario input[type="email"],
+#formulario input[type="date"],
+#formulario select {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  display: block;
+  font-family: inherit;
+}
+
+#formulario input[type="radio"] {
+  width: auto;
+  display: inline-block;
+  margin-right: 6px;
+}
+
+#formulario button[type="submit"] {
+  background-color: var(--terciary-color);
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  font-family: "Marcellus", serif;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#formulario button[type="submit"]:hover {
+  background-color: #094578;
+  transform: translateY(-2px);
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* --- TABLET (pantallas hasta 1024px) --- */
+@media (max-width: 1024px) {
+  body {
+    margin: 3%;
+  }
+
+  .menu ul {
+    gap: 16px 25px;
+    font-size: 18px;
+  }
+}
+/* --- MOBILE (pantallas hasta 768px) --- */
+@media (max-width: 768px) {
+  body {
+    margin: 15px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-hamburguesa {
+    display: inline-block;
+  }
+
+  .menu ul {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    width: 100%;
+    max-width: 320px;
+    margin-top: 12px;
+    padding: 16px;
+    background-color: rgba(255, 255, 255, 0.92);
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  }
+
+  /* Clase que agrega/quita JavaScript al hacer clic */
+  .menu ul.activo {
+    display: flex;
+  }
+
+  /* Apila Habilidades en celular y pasa Intereses a 1 columna */
+  #contenedor {
+    flex-direction: column;
+  }
+
+  .contenedor-intereses {
+    grid-template-columns: 1fr;
+  }
+
+  .tarjeta-interes img {
+    height: 220px;
+  }
+
+  #formulario input[type="text"],
+  #formulario input[type="email"],
+  #formulario input[type="date"],
+  #formulario select {
+    max-width: 100%;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 25px 20px;
+  }
+
+  .hero-botones {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-imagen {
+    flex: none;
+  }
+
+  .hero-imagen img {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+/* Respetar preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero {
+    animation: none;
+  }
+
+  .btn-principal,
+  .btn-secundario,
+  .tarjeta-interes,
+  .menu-hamburguesa,
+  a,
+  #formulario button[type="submit"] {
+    transition: none;
+  }
+}
